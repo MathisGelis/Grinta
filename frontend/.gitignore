@@ -48,3 +48,6 @@ app-example
 
 *.md
 
+
+# Le lockfile du frontend est versionné : les builds installent avec npm ci
+!package-lock.json
